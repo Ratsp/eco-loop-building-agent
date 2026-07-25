@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/*.log
+
+# Reports
+reports/*.csv
+reports/*.pdf
+reports/*.md
+
+# EnergyPlus outputs
+data/output/
+*.eso
+*.mtr
+*.end
+*.rdd
+*.mdd
+*.eio
+*.err
+*.csv
+!requirements.txt
+
+# Streamlit
+.streamlit/
+
+# Misc
+*.bak
+*.tmp
