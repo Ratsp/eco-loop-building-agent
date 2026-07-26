@@ -1,0 +1,93 @@
+!-Generator EnergyPlus V24.2.0
+Version,24.2;
+
+SimulationControl,
+  Yes,                     !- Do Zone Sizing Calculation
+  Yes,                     !- Do System Sizing Calculation
+  Yes,                     !- Do Plant Sizing Calculation
+  No,                      !- Run Simulation for Sizing Periods
+  Yes;                     !- Run Simulation for Weather File Run Periods
+
+Building,
+  Minimal Office Building, !- Name
+  0.0,                     !- North Axis {deg}
+  City,                    !- Terrain
+  0.04,                    !- Loads Convergence Tolerance Value {W}
+  0.04,                    !- Temperature Convergence Tolerance Value {deltaC}
+  FullExterior,            !- Solar Distribution
+  25,                      !- Maximum Number of Warmup Days
+  6;                       !- Minimum Number of Warmup Days
+
+Timestep,6;
+
+Site:Location,
+  Denver Centennial CO USA WMO=724690, !- Name
+  39.74,                   !- Latitude {deg}
+  -104.9,                  !- Longitude {deg}
+  -7.0,                    !- Time Zone {hr}
+  1672.0;                  !- Elevation {m}
+
+RunPeriod,
+  Run Period 1,            !- Name
+  1,                       !- Begin Month
+  1,                       !- Begin Day of Month
+  2026,                    !- Begin Year
+  12,                      !- End Month
+  31,                      !- End Day of Month
+  2026,                    !- End Year
+  Tuesday,                 !- Day of Week for Start Day
+  Yes,                     !- Use Weather File Holidays and Special Days
+  Yes,                     !- Use Weather File Daylight Saving Period
+  No,                      !- Apply Weekend Holiday Rule
+  Yes,                     !- Use Weather File Rain Indicators
+  Yes;                     !- Use Weather File Snow Indicators
+
+Material,
+  Concrete_100mm,          !- Name
+  Rough,                   !- Roughness
+  0.1,                     !- Thickness {m}
+  1.4,                     !- Conductivity {W/m-K}
+  2200,                    !- Density {kg/m3}
+  840,                     !- Specific Heat {J/kg-K}
+  0.9,                     !- Thermal Absorptance
+  0.7,                     !- Solar Absorptance
+  0.7;                     !- Visible Absorptance
+
+Construction,
+  Exterior_Wall,           !- Name
+  Concrete_100mm;          !- Outside Layer
+
+Zone,
+  Main_Office_Zone,        !- Name
+  0,                       !- Direction of Relative North {deg}
+  0, 0, 0,                 !- X,Y,Z {m}
+  1,                       !- Type
+  1,                       !- Multiplier
+  autocalculate,           !- Ceiling Height {m}
+  autocalculate;           !- Volume {m3}
+
+ScheduleTypeLimits,
+  TemperatureLimits,       !- Name
+  0, 100,                  !- Range
+  Continuous,              !- Numeric Type
+  Temperature;             !- Unit Type
+
+Schedule:Constant,
+  Optimized_Cooling_Setpoint, !- Name
+  TemperatureLimits,       !- Schedule Type Limits Name
+  24.0;                    !- Constant Value (AI optimized)
+
+Schedule:Constant,
+  Optimized_Heating_Setpoint, !- Name
+  TemperatureLimits,       !- Schedule Type Limits Name
+  21.0;                    !- Constant Value (AI optimized)
+
+ThermostatSetpoint:DualSetpoint,
+  Office_Thermostat_Setpoints, !- Name
+  Optimized_Heating_Setpoint, !- Heating Setpoint Temperature Schedule Name
+  Optimized_Cooling_Setpoint; !- Cooling Setpoint Temperature Schedule Name
+
+ZoneControl:Thermostat,
+  Office_Thermostat,       !- Name
+  Main_Office_Zone,        !- Zone Name
+  Office_Thermostat_Setpoints; !- Control Type Schedule Name
