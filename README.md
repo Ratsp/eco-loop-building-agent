@@ -4,7 +4,7 @@
 
 ### *Autonomous AI-Driven Closed-Loop Building Optimization*
 
-**[🎥 View Demonstration Video](https://your-demo-video-link-here)**
+**[⚡ Live Deployed App](https://eco-loop-building-agent.streamlit.app) | [🎥 View Demonstration Video](https://drive.google.com/file/d/1FFjXyGrySwi3lRNWHdXyX7b48NuVw0D0/view?usp=sharing)**
 
 > Transforming passive buildings into self-optimizing, energy-conscious structures  
 > through the fusion of physics-based simulation and open-source AI reasoning.
@@ -14,7 +14,7 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![EnergyPlus](https://img.shields.io/badge/EnergyPlus-Simulation_Engine-2E8B57?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDAgMjAgMTAgMTAgMCAwIDAgMC0yMHoiLz48L3N2Zz4=)](https://energyplus.net)
 [![Groq LLM](https://img.shields.io/badge/Groq-Llama_3.3_70B-F78166?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDAgMjAgMTAgMTAgMCAwIDAgMC0yMHoiLz48L3N2Zz4=)](https://groq.com)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://eco-loop-building-agent.streamlit.app)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Tool_Architecture-6366F1?style=for-the-badge)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
