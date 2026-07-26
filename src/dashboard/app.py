@@ -34,7 +34,7 @@ st.set_page_config(
 
 # ─── Custom CSS ──────────────────────────────────────────────────────────────
 def inject_custom_css():
-    """Inject professional green-themed custom CSS."""
+    """Inject clean, professional green-themed CSS."""
     st.markdown("""
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
@@ -42,172 +42,198 @@ def inject_custom_css():
     * { font-family: 'Inter', sans-serif; }
     
     .stApp {
-        background: linear-gradient(135deg, #0a1f0a 0%, #0d2818 30%, #102d1b 60%, #0a1f0a 100%);
+        background: #0c1a12;
     }
     
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #0d2818 0%, #0a1f0a 100%);
-        border-right: 1px solid rgba(34, 197, 94, 0.2);
+        background: #0f1f15;
+        border-right: 1px solid rgba(34, 197, 94, 0.12);
     }
     
     .main-header {
-        background: linear-gradient(135deg, rgba(34, 197, 94, 0.15), rgba(16, 185, 129, 0.1));
-        border: 1px solid rgba(34, 197, 94, 0.3);
-        border-radius: 16px;
-        padding: 24px 32px;
-        margin-bottom: 24px;
-        backdrop-filter: blur(10px);
+        background: rgba(34, 197, 94, 0.06);
+        border: 1px solid rgba(34, 197, 94, 0.15);
+        border-radius: 14px;
+        padding: 28px 36px;
+        margin-bottom: 28px;
     }
     
     .main-header h1 {
-        color: #22c55e;
-        font-size: 2.2em;
+        color: #4ade80;
+        font-size: 1.9em;
         font-weight: 700;
         margin: 0;
-        text-shadow: 0 0 20px rgba(34, 197, 94, 0.3);
+        letter-spacing: -0.01em;
     }
     
     .main-header p {
-        color: #86efac;
-        font-size: 1.1em;
-        margin: 4px 0 0 0;
-        opacity: 0.85;
+        color: rgba(134, 239, 172, 0.7);
+        font-size: 1em;
+        font-weight: 400;
+        margin: 6px 0 0 0;
     }
     
     .metric-card {
-        background: linear-gradient(135deg, rgba(34, 197, 94, 0.08), rgba(16, 185, 129, 0.05));
-        border: 1px solid rgba(34, 197, 94, 0.25);
+        background: rgba(34, 197, 94, 0.04);
+        border: 1px solid rgba(34, 197, 94, 0.12);
         border-radius: 12px;
-        padding: 20px;
+        padding: 22px;
         text-align: center;
-        transition: all 0.3s ease;
+        transition: border-color 0.2s ease, transform 0.2s ease;
     }
     
     .metric-card:hover {
-        border-color: rgba(34, 197, 94, 0.5);
-        box-shadow: 0 4px 20px rgba(34, 197, 94, 0.15);
-        transform: translateY(-2px);
+        border-color: rgba(34, 197, 94, 0.3);
+        transform: translateY(-1px);
     }
     
     .metric-value {
         font-size: 2em;
         font-weight: 700;
-        color: #22c55e;
-        text-shadow: 0 0 10px rgba(34, 197, 94, 0.3);
+        color: #4ade80;
+        line-height: 1.2;
     }
     
     .metric-label {
-        font-size: 0.85em;
-        color: #86efac;
+        font-size: 0.75em;
+        color: rgba(134, 239, 172, 0.6);
         text-transform: uppercase;
-        letter-spacing: 1px;
-        margin-top: 4px;
+        letter-spacing: 1.5px;
+        margin-top: 6px;
+        font-weight: 500;
     }
     
-    .metric-delta-positive { color: #4ade80; }
-    .metric-delta-negative { color: #f87171; }
-    
-    .status-badge {
-        display: inline-block;
-        padding: 4px 12px;
-        border-radius: 20px;
-        font-size: 0.8em;
-        font-weight: 600;
-    }
-    
-    .status-active {
-        background: rgba(34, 197, 94, 0.2);
-        color: #22c55e;
-        border: 1px solid rgba(34, 197, 94, 0.4);
-    }
-    
-    .status-idle {
-        background: rgba(250, 204, 21, 0.2);
-        color: #facc15;
-        border: 1px solid rgba(250, 204, 21, 0.4);
-    }
+    .metric-delta-positive { color: #4ade80; font-size: 0.85em; margin-top: 4px; }
+    .metric-delta-negative { color: #f87171; font-size: 0.85em; margin-top: 4px; }
     
     .phase-indicator {
-        background: linear-gradient(90deg, rgba(34, 197, 94, 0.1), rgba(16, 185, 129, 0.05));
+        background: rgba(34, 197, 94, 0.04);
         border-left: 3px solid #22c55e;
-        padding: 12px 16px;
-        border-radius: 0 8px 8px 0;
-        margin: 8px 0;
+        padding: 14px 18px;
+        border-radius: 0 10px 10px 0;
+        margin: 10px 0;
+        color: #d1fae5;
+        font-size: 0.92em;
+        line-height: 1.7;
     }
     
     .section-header {
-        color: #22c55e;
-        border-bottom: 2px solid rgba(34, 197, 94, 0.3);
-        padding-bottom: 8px;
-        margin-bottom: 16px;
+        color: #4ade80;
+        border-bottom: 1px solid rgba(34, 197, 94, 0.15);
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        font-weight: 600;
     }
     
     /* Streamlit metric overrides */
     [data-testid="stMetric"] {
-        background: linear-gradient(135deg, rgba(34, 197, 94, 0.08), rgba(16, 185, 129, 0.04));
-        border: 1px solid rgba(34, 197, 94, 0.2);
+        background: rgba(34, 197, 94, 0.04);
+        border: 1px solid rgba(34, 197, 94, 0.1);
         border-radius: 10px;
-        padding: 16px;
+        padding: 18px;
+        overflow: visible !important;
     }
     
     [data-testid="stMetricValue"] {
-        color: #22c55e !important;
+        color: #4ade80 !important;
+        font-weight: 600 !important;
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+        word-break: break-word !important;
+        font-size: calc(1.4rem + 0.4vw) !important;
+    }
+    
+    [data-testid="stMetricLabel"] {
+        color: rgba(134, 239, 172, 0.6) !important;
+        font-weight: 500 !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.5px !important;
+        font-size: 0.75em !important;
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
     }
     
     [data-testid="stMetricDelta"] svg {
         display: none;
     }
     
+    [data-testid="stMetricDelta"] {
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+    }
+    
     /* Sidebar styling */
     [data-testid="stSidebar"] .stRadio > label {
-        color: #86efac;
+        color: rgba(134, 239, 172, 0.7);
     }
     
     div[role="radiogroup"] label {
         color: #d1fae5 !important;
+        font-weight: 400 !important;
+        font-size: 0.92em !important;
     }
     
     .stButton > button {
-        background: linear-gradient(135deg, #16a34a, #15803d);
+        background: #16a34a;
         color: white;
         border: none;
         border-radius: 8px;
-        padding: 8px 24px;
+        padding: 10px 24px;
         font-weight: 600;
-        transition: all 0.3s ease;
+        font-size: 0.88em;
+        transition: all 0.2s ease;
+        letter-spacing: 0.01em;
     }
     
     .stButton > button:hover {
-        background: linear-gradient(135deg, #22c55e, #16a34a);
-        box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4);
+        background: #22c55e;
         transform: translateY(-1px);
     }
     
     .stExpander {
-        background: rgba(34, 197, 94, 0.05);
-        border: 1px solid rgba(34, 197, 94, 0.15);
+        background: rgba(34, 197, 94, 0.03);
+        border: 1px solid rgba(34, 197, 94, 0.1);
         border-radius: 10px;
     }
     
     hr {
-        border-color: rgba(34, 197, 94, 0.2);
+        border-color: rgba(34, 197, 94, 0.1);
     }
     
     .stTabs [data-baseweb="tab-list"] {
-        gap: 8px;
+        gap: 4px;
     }
     
     .stTabs [data-baseweb="tab"] {
-        background: rgba(34, 197, 94, 0.08);
-        border: 1px solid rgba(34, 197, 94, 0.2);
+        background: rgba(34, 197, 94, 0.04);
+        border: 1px solid rgba(34, 197, 94, 0.1);
         border-radius: 8px 8px 0 0;
-        color: #86efac;
+        color: rgba(134, 239, 172, 0.7);
+        font-size: 0.88em;
     }
     
     .stTabs [aria-selected="true"] {
-        background: rgba(34, 197, 94, 0.2) !important;
-        border-color: #22c55e !important;
-        color: #22c55e !important;
+        background: rgba(34, 197, 94, 0.12) !important;
+        border-color: rgba(34, 197, 94, 0.3) !important;
+        color: #4ade80 !important;
+    }
+    
+    /* Cleaner headings */
+    h1, h2, h3 { color: #d1fae5; font-weight: 600; }
+    p, li { color: rgba(209, 250, 229, 0.75); line-height: 1.65; }
+    
+    /* Data tables */
+    [data-testid="stDataFrame"] {
+        border: 1px solid rgba(34, 197, 94, 0.08);
+        border-radius: 8px;
+    }
+    
+    /* Info/Warning boxes */
+    .stAlert {
+        border-radius: 10px;
     }
     </style>
     """, unsafe_allow_html=True)
@@ -240,22 +266,22 @@ GREEN_PALETTE = [
 def create_chart_layout(title: str, xaxis: str = "", yaxis: str = "") -> dict:
     """Create a standardized chart layout."""
     return {
-        "title": {"text": title, "font": {"color": "#22c55e", "size": 16}},
+        "title": {"text": title, "font": {"color": "#4ade80", "size": 15}},
         "paper_bgcolor": "rgba(0,0,0,0)",
-        "plot_bgcolor": "rgba(10,31,10,0.3)",
-        "font": {"color": "#86efac", "family": "Inter"},
+        "plot_bgcolor": "rgba(12,26,18,0.4)",
+        "font": {"color": "rgba(134,239,172,0.7)", "family": "Inter", "size": 12},
         "xaxis": {
             "title": xaxis,
-            "gridcolor": "rgba(34,197,94,0.1)",
-            "zerolinecolor": "rgba(34,197,94,0.15)",
+            "gridcolor": "rgba(34,197,94,0.06)",
+            "zerolinecolor": "rgba(34,197,94,0.1)",
         },
         "yaxis": {
             "title": yaxis,
-            "gridcolor": "rgba(34,197,94,0.1)",
-            "zerolinecolor": "rgba(34,197,94,0.15)",
+            "gridcolor": "rgba(34,197,94,0.06)",
+            "zerolinecolor": "rgba(34,197,94,0.1)",
         },
-        "legend": {"font": {"color": "#86efac"}},
-        "margin": {"t": 50, "b": 40, "l": 50, "r": 20},
+        "legend": {"font": {"color": "rgba(134,239,172,0.7)"}},
+        "margin": {"t": 50, "b": 50, "l": 55, "r": 25},
     }
 
 

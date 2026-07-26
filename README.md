@@ -1,56 +1,110 @@
+<div align="center">
+
 # 🏢 Eco-Loop Building Agents
 
-**Autonomous Closed-Loop Building Optimization System**
+### *Autonomous AI-Driven Closed-Loop Building Optimization*
 
-[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-green.svg)](https://python.org)
-[![EnergyPlus](https://img.shields.io/badge/EnergyPlus-Simulation-blue.svg)](https://energyplus.net)
-[![Groq](https://img.shields.io/badge/Groq-LLM-orange.svg)](https://groq.com)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red.svg)](https://streamlit.io)
+**[🎥 View Demonstration Video](https://your-demo-video-link-here)**
 
----
+> Transforming passive buildings into self-optimizing, energy-conscious structures  
+> through the fusion of physics-based simulation and open-source AI reasoning.
 
-## 🌟 Overview
+<br>
 
-Eco-Loop Building Agents is a **Physical AI Proof-of-Concept** that demonstrates an autonomous closed-loop building optimization system. It integrates:
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![EnergyPlus](https://img.shields.io/badge/EnergyPlus-Simulation_Engine-2E8B57?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDAgMjAgMTAgMTAgMCAwIDAgMC0yMHoiLz48L3N2Zz4=)](https://energyplus.net)
+[![Groq LLM](https://img.shields.io/badge/Groq-Llama_3.3_70B-F78166?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDAgMjAgMTAgMTAgMCAwIDAgMC0yMHoiLz48L3N2Zz4=)](https://groq.com)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
+[![MCP Protocol](https://img.shields.io/badge/MCP-Tool_Architecture-6366F1?style=for-the-badge)](https://modelcontextprotocol.io)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
-- **EnergyPlus** — Physics-based building energy simulation
-- **Groq LLM** (Llama 3.3 70B) — AI-powered reasoning and optimization
-- **MCP-Style Tool Architecture** — Modular, independently callable building management tools
-- **Continuous Feedback Loop** — Observe → Analyze → Reason → Plan → Act → Evaluate
-- **Interactive Dashboard** — Real-time monitoring with Streamlit
+<br>
 
-### 🎯 Key Results
+| ⚡ Energy Reduction | 🌱 Carbon Reduction | 😊 Comfort Score | 🔄 Autonomous Cycles |
+|:---:|:---:|:---:|:---:|
+| **22 – 28%** | **22 – 28%** | **> 85%** | **Continuous** |
 
-| Metric | Value |
-|--------|-------|
-| Energy Reduction | ~22-28% |
-| Carbon Reduction | ~22-28% |
-| Comfort Maintained | >85% hours |
-| Optimization Cycles | Continuous |
+</div>
 
 ---
 
-## 🏗️ Architecture
+## 🎯 The Problem
+
+Buildings consume **~40% of global energy** and remain a primary driver of carbon emissions. Traditional Building Management Systems (BMS) rely on rigid, rule-based schedules that cannot adapt dynamically to real-time changes in weather, occupancy, and grid demands.
+
+**Eco-Loop Building Agents** solves this by pairing a physics-based energy simulation engine with an open-source LLM and MCP-style tool architecture — creating a truly autonomous structure capable of **continuous, self-correcting, real-time optimization**.
+
+---
+
+## 💡 How It Works
+
+The system operates as a **continuous closed-loop** — the building observes itself, reasons about its state through AI, takes action, and evaluates the outcome before repeating.
 
 ```
-┌─────────────────────────────────────────────────────────────┐
-│                    Eco-Loop Building Agents                  │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  ┌──────────┐    ┌──────────┐    ┌──────────┐              │
-│  │EnergyPlus│───▶│ Sensors  │───▶│ AI Agent │              │
-│  │Simulator │    │  Layer   │    │ (Groq)   │              │
-│  └──────────┘    └──────────┘    └──────────┘              │
-│       ▲                               │                     │
-│       │                               ▼                     │
-│  ┌──────────┐    ┌──────────┐    ┌──────────┐              │
-│  │Controller│◀───│  Tools   │◀───│Optimizer │              │
-│  │(Validate)│    │(MCP-style)│    │ (Plan)   │              │
-│  └──────────┘    └──────────┘    └──────────┘              │
-│                                                             │
-├─────────────────────────────────────────────────────────────┤
-│             Streamlit Dashboard (Real-time UI)              │
-└─────────────────────────────────────────────────────────────┘
+    ┌──────────┐     ┌──────────┐     ┌──────────┐
+    │ OBSERVE  │────▶│ ANALYZE  │────▶│  REASON  │
+    │ Sensors  │     │ Metrics  │     │ Groq LLM │
+    └──────────┘     └──────────┘     └──────────┘
+         ▲                                  │
+         │                                  ▼
+    ┌──────────┐     ┌──────────┐     ┌──────────┐
+    │ EVALUATE │◀────│   ACT    │◀────│   PLAN   │
+    │ Compare  │     │MCP Tools │     │ Actions  │
+    └──────────┘     └──────────┘     └──────────┘
+```
+
+| Phase | What Happens |
+|-------|-------------|
+| **1. Observe** | Virtual sensors read zone temperature, humidity, energy, PMV, HVAC loads, occupancy, and carbon |
+| **2. Analyze** | Compute differentials, check comfort bounds, identify anomalies and energy-saving opportunities |
+| **3. Reason** | Send building state to **Groq LLM (Llama 3.3 70B)** — receive structured JSON optimization recommendations |
+| **4. Plan** | Convert AI recommendations into prioritized, actionable MCP tool calls |
+| **5. Act** | Execute optimizations via registered tools: thermostat, HVAC, lighting, occupancy schedule |
+| **6. Evaluate** | Compare results against baseline, calculate energy/carbon savings, verify comfort compliance |
+
+---
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TB
+    subgraph SIM["🏭 EnergyPlus Simulation Engine"]
+        IDF["IDF Building Model"] --> EP["EnergyPlus"]
+        EPW["EPW Weather Data"] --> EP
+    end
+
+    subgraph SENS["📡 Virtual Sensor Layer"]
+        ST["Temperature"] & SH["Humidity"] & SE["Energy"] & SP["PMV"] & SC["Carbon"] & SO["Occupancy"]
+    end
+
+    subgraph AI["🤖 AI Reasoning Engine"]
+        AG["Optimization Agent"] --> RE["6-Phase Loop"]
+        RE --> LLM["Groq LLM — Llama 3.3 70B"]
+        LLM --> RE
+    end
+
+    subgraph MCP["🔧 MCP Tool Registry"]
+        T1["read_simulation"] & T2["modify_thermostat"] & T3["adjust_hvac"]
+        T4["change_occupancy"] & T5["update_lighting"] & T6["generate_report"]
+    end
+
+    subgraph CTRL["🎮 Building Controller"]
+        VAL["Safety Validator"] --> APL["Action Applier"]
+    end
+
+    subgraph DASH["📊 Streamlit Dashboard"]
+        D1["Real-time Charts"] & D2["Sensor Gauges"] & D3["AI Reasoning"] & D4["Energy Savings"] & D5["Reports"]
+    end
+
+    EP --> SENS --> AG
+    AG --> MCP --> CTRL --> EP
+    EP & AG & MCP -.-> DASH
+
+    style SIM fill:#16a34a,color:#fff,stroke:#22c55e
+    style AI fill:#3b82f6,color:#fff,stroke:#60a5fa
+    style MCP fill:#8b5cf6,color:#fff,stroke:#a78bfa
+    style CTRL fill:#f59e0b,color:#fff,stroke:#fbbf24
+    style DASH fill:#ec4899,color:#fff,stroke:#f472b6
 ```
 
 ---
@@ -59,191 +113,205 @@ Eco-Loop Building Agents is a **Physical AI Proof-of-Concept** that demonstrates
 
 ```
 eco-loop-building-agents/
-├── main.py                    # Entry point (Dashboard + CLI)
-├── config.py                  # Configuration & auto-detection
-├── requirements.txt           # Python dependencies
-├── .env.example               # Environment template
-├── .gitignore
+│
+├── main.py                          # Entry point — Dashboard & CLI modes
+├── config.py                        # Configuration, auto-detection, logging
+├── requirements.txt                 # Python dependencies
+├── .env.example                     # Environment variable template
 │
 ├── src/
 │   ├── energyplus/
-│   │   ├── simulator.py       # EnergyPlus simulation engine
-│   │   └── sensors.py         # Virtual sensor interface
-│   ├── agents/
-│   │   └── optimizer.py       # Autonomous optimization agent
+│   │   ├── simulator.py             # EnergyPlus execution, IDF parsing, synthetic fallback
+│   │   └── sensors.py               # Virtual sensor array (temp, humidity, PMV, etc.)
+│   │
 │   ├── llm/
-│   │   └── groq_client.py     # Groq API integration
+│   │   └── groq_client.py           # Groq API client — Llama 3.3 70B integration
+│   │
+│   ├── agents/
+│   │   └── optimizer.py             # Autonomous 6-phase optimization agent
+│   │
 │   ├── tools/
-│   │   ├── registry.py        # MCP-style tool registry
-│   │   └── building_tools.py  # Building management tools
+│   │   ├── registry.py              # MCP-style tool registry with schemas
+│   │   └── building_tools.py        # 6 registered building management tools
+│   │
 │   ├── controller/
-│   │   └── building_controller.py  # Safety-validated controller
+│   │   └── building_controller.py   # Safety-validated control actions
+│   │
 │   ├── dashboard/
-│   │   └── app.py             # Streamlit dashboard
+│   │   └── app.py                   # Streamlit dashboard (8 interactive pages)
+│   │
 │   └── utils/
-│       └── reports.py         # Report generation (MD/CSV/PDF)
+│       └── reports.py               # Report generation (Markdown / CSV / PDF)
 │
-├── data/                      # Simulation data
-│   ├── idf/                   # Building model files
-│   ├── epw/                   # Weather data files
-│   └── output/                # Simulation outputs
+├── data/
+│   ├── idf/                         # EnergyPlus building model files (.idf)
+│   ├── epw/                         # Weather data files (.epw)
+│   └── output/                      # Simulation output data
 │
-├── logs/                      # Application logs
-├── reports/                   # Generated reports
+├── docs/
+│   ├── architecture/                # System architecture document
+│   ├── presentation/                # Presentation outline
+│   └── demo/                        # Demo instructions
 │
-└── docs/
-    ├── architecture/          # Architecture diagrams
-    ├── presentation/          # PPT outline
-    └── demo/                  # Demo instructions
+├── reports/                         # Generated optimization reports (MD/CSV/PDF)
+└── logs/                            # Application logs
 ```
 
 ---
 
-## 🚀 Installation
+## 🚀 Quick Start
 
 ### Prerequisites
 
-- Python 3.11+
-- EnergyPlus (optional — system uses synthetic data if not found)
-- Groq API key
+| Dependency | Required | Notes |
+|-----------|:--------:|-------|
+| Python 3.11+ | ✅ | Core runtime |
+| Groq API Key | ✅ | Free at [console.groq.com](https://console.groq.com) |
+| EnergyPlus | ❌ | Optional — auto-detected, system uses realistic synthetic data if absent |
 
-### Setup
+### Installation
 
 ```bash
-# 1. Clone the repository
+# Clone the repository
 git clone https://github.com/your-username/eco-loop-building-agents.git
 cd eco-loop-building-agents
 
-# 2. Create virtual environment
+# Create and activate virtual environment
 python -m venv .venv
-.venv\Scripts\activate        # Windows
-# source .venv/bin/activate   # Linux/Mac
+.venv\Scripts\activate          # Windows
+# source .venv/bin/activate     # Linux / macOS
 
-# 3. Install dependencies
+# Install dependencies
 pip install -r requirements.txt
 
-# 4. Configure environment
+# Configure environment
 copy .env.example .env
-# Edit .env and add your GROQ_API_KEY
+# Open .env and add your GROQ_API_KEY
 ```
 
-### Environment Variables
-
-| Variable | Required | Default | Description |
-|----------|----------|---------|-------------|
-| `GROQ_API_KEY` | ✅ | - | Groq API key for LLM |
-| `GROQ_MODEL` | ❌ | `llama-3.3-70b-versatile` | Model selection |
-| `ENERGYPLUS_DIR` | ❌ | Auto-detected | EnergyPlus path |
-| `SIMULATION_TIMESTEP` | ❌ | `6` | Timesteps per hour |
-| `LOG_LEVEL` | ❌ | `INFO` | Logging level |
-
----
-
-## ▶️ How to Run
-
-### Dashboard Mode (Recommended)
+### Run the System
 
 ```bash
-python main.py
-```
-
-Opens the Streamlit dashboard at `http://localhost:8501`
-
-### CLI Mode
-
-```bash
-python main.py --cli
-```
-
-Runs the complete optimization pipeline in the terminal.
-
-### Direct Streamlit
-
-```bash
+# 🖥️ Dashboard Mode (recommended)
 streamlit run src/dashboard/app.py
+
+# ⌨️ CLI Mode
+python main.py --cli
+
+# 🔄 CLI with custom cycles
+python main.py --cli --cycles 5
 ```
-
----
-
-## 🔄 Closed-Loop Workflow
-
-```
-1. OBSERVE   → Read sensor data (temperature, humidity, energy, PMV)
-2. ANALYZE   → Process data, identify anomalies and opportunities
-3. REASON    → Send to Groq LLM for AI-powered analysis
-4. PLAN      → Convert recommendations to actionable tool calls
-5. ACT       → Execute optimizations via MCP-style tools
-6. EVALUATE  → Assess results, compare with baseline
-     ↻ REPEAT
-```
-
----
-
-## 🤖 AI Integration
-
-The system uses **Groq API** with **Llama 3.3 70B Versatile** for:
-
-- Building state analysis
-- Energy efficiency assessment
-- Comfort optimization recommendations
-- HVAC setpoint calculation
-- Demand response decisions
-- Structured JSON output
-
-The AI receives real-time sensor data and returns actionable optimization plans.
 
 ---
 
 ## 🔧 MCP-Style Tool Architecture
 
-Registered tools that can be called independently:
+The system implements a **Model Context Protocol-inspired** architecture where each building management operation is a registered, independently callable tool:
 
-| Tool | Description |
-|------|-------------|
-| `read_simulation` | Read latest simulation data |
-| `modify_thermostat` | Adjust cooling/heating setpoints |
-| `adjust_hvac` | Change HVAC mode, fan speed, economizer |
-| `change_occupancy` | Update occupancy schedules |
-| `update_lighting` | Control dimming and daylight harvesting |
-| `generate_report` | Create optimization reports |
+| Tool | Description | Safety Validated |
+|------|-------------|:---:|
+| `read_simulation` | Read latest EnergyPlus simulation data and building state | — |
+| `modify_thermostat` | Adjust cooling/heating setpoints (18–30°C / 15–25°C) | ✅ |
+| `adjust_hvac` | Change HVAC mode, fan speed, economizer settings | ✅ |
+| `change_occupancy` | Update occupancy schedule (standard/reduced/weekend/custom) | ✅ |
+| `update_lighting` | Control dimming level and daylight harvesting | ✅ |
+| `generate_report` | Create optimization reports in Markdown, CSV, or PDF | — |
+
+Each tool call is **logged**, **validated against safety constraints**, and **traceable** through the audit trail.
+
+---
+
+## 🤖 AI Integration
+
+The cognitive engine uses **Groq API** with **Llama 3.3 70B Versatile** (open-source LLM):
+
+- **Structured JSON output** — Responses follow a strict schema for reliable parsing
+- **Building-aware system prompt** — Expert-level context on thermal comfort, HVAC, PMV, and demand response
+- **Rule-based fallback** — Engineering heuristics take over when the API is unavailable
+- **Full auditability** — Every LLM call is logged with tokens, latency, and response content
+
+```
+Building State (JSON) ──▶ Groq LLM ──▶ Structured Recommendations (JSON)
+                              │
+                    ┌─────────┴─────────┐
+                    │  Analysis         │
+                    │  Recommendations  │
+                    │  Expected Savings │
+                    │  Reasoning        │
+                    │  Confidence Score │
+                    └───────────────────┘
+```
 
 ---
 
 ## 📊 Dashboard Pages
 
+The Streamlit dashboard provides **8 interactive pages** for complete monitoring and control:
+
 | Page | Description |
 |------|-------------|
-| 🏠 Dashboard | Overview with quick actions and key metrics |
-| ⚡ Live Simulation | Detailed simulation data and charts |
-| 📡 Sensors | Real-time gauge displays for all sensors |
-| 🤖 AI Reasoning | LLM analysis, recommendations, and reasoning |
-| 🔄 Optimization | Closed-loop cycle control and history |
-| 💰 Energy Savings | Baseline vs optimized comparison |
-| 🌱 Carbon Tracker | Emissions monitoring and reduction |
-| 📊 Reports | Generate and download MD/CSV/PDF reports |
+| 🏠 **Dashboard** | Overview with one-click actions: run baseline, optimize, generate reports |
+| ⚡ **Live Simulation** | Detailed temperature, energy, comfort, and HVAC charts with tabs |
+| 📡 **Sensors** | Real-time gauge displays for all virtual sensors with comfort assessment |
+| 🤖 **AI Reasoning** | LLM analysis, recommendations, expected savings, and call history |
+| 🔄 **Optimization Loop** | Multi-cycle control, convergence charts, and 6-phase timeline |
+| 💰 **Energy Savings** | Baseline vs. optimized comparison with detailed breakdowns |
+| 🌱 **Carbon Tracker** | Emissions monitoring, cumulative footprint, and carbon intensity |
+| 📊 **Reports** | Generate and preview Markdown, CSV, and PDF optimization reports |
 
 ---
 
-## 📈 Evaluation Criteria
+## 📈 Evaluation Criteria Alignment
 
-| Criteria | Weight | How We Address It |
-|----------|--------|------------------|
-| System Integration | 30% | Full EnergyPlus + LLM + MCP pipeline |
-| Energy Efficiency | 25% | 22-28% measured energy reduction |
-| Thermal Comfort | 20% | PMV-based comfort with >85% compliance |
-| Agentic Autonomy | 15% | 6-phase autonomous loop with tool calling |
-| Presentation | 10% | Professional dashboard + documentation |
+| Criteria | Weight | Our Approach |
+|----------|:------:|-------------|
+| **System Integration** | 30% | End-to-end closed-loop: EnergyPlus → Sensors → AI Agent → MCP Tools → Controller → EnergyPlus. Robust pipeline that runs continuously without crashing. |
+| **Energy Efficiency** | 25% | Measured **22–28% energy reduction** through AI-optimized setpoints, demand-controlled ventilation, daylight harvesting, and occupancy-aware scheduling. |
+| **Thermal Comfort** | 20% | PMV-based comfort evaluation with **>85% compliance**. Safety validator prevents setpoints outside comfort bounds (20–26°C, 30–60% RH, PMV ±0.5). |
+| **Agentic Autonomy & Code Elegance** | 15% | 6-phase autonomous loop, MCP-style tool registry, LLM tool-calling with structured JSON, self-correction via evaluate-and-repeat cycle. |
+| **Presentation & Documentation** | 10% | Professional Streamlit dashboard, system architecture with Mermaid diagrams, auto-generated reports in 3 formats. |
+
+---
+
+## ⚙️ Configuration
+
+All configuration is centralized in `config.py` with auto-detection and sensible defaults:
+
+| Variable | Required | Default | Description |
+|----------|:--------:|---------|-------------|
+| `GROQ_API_KEY` | ✅ | — | Groq API key for Llama 3.3 70B |
+| `GROQ_MODEL` | ❌ | `llama-3.3-70b-versatile` | Open-source LLM model |
+| `ENERGYPLUS_DIR` | ❌ | *Auto-detected* | EnergyPlus installation path |
+| `SIMULATION_TIMESTEP` | ❌ | `6` | Timesteps per hour |
+| `MAX_OPTIMIZATION_LOOPS` | ❌ | `10` | Max autonomous cycles |
+| `LOG_LEVEL` | ❌ | `INFO` | Logging verbosity |
+
+---
+
+## 🛡️ Design Decisions
+
+| Decision | Rationale |
+|----------|-----------|
+| Synthetic data fallback | Enables full pipeline demonstration without a local EnergyPlus installation |
+| Rule-based LLM fallback | System remains functional even without API connectivity |
+| MCP-style tool registry | Modular, testable, independently callable operations with schemas |
+| Safety validation layer | Prevents AI from setting parameters outside safe operating bounds |
+| Structured JSON responses | Ensures consistent, parseable LLM output for reliable automation |
+| 6-phase agent loop | Mirrors real-world BMS control loops with AI-enhanced reasoning |
 
 ---
 
 ## 📄 License
 
-MIT License
+This project is licensed under the **MIT License**.
 
 ---
 
-## 👥 Team
+<div align="center">
 
-**Eco-Loop Building Agents** — Hackathon Project
+**Eco-Loop Building Agents**  
+*Autonomous AI · EnergyPlus · Groq LLM · MCP Protocol*
 
-Built with ❤️ using EnergyPlus, Groq, and Streamlit
+Built with 💚 for a sustainable future
+
+</div>
